@@ -6,7 +6,7 @@ on:
 
 jobs:
   refresh:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: write
     env:
@@ -18,7 +18,7 @@ jobs:
         with:
           persist-credentials: true
       - name: "Setup Ruby"
-        uses: ruby/setup-ruby@v1.213.0
+        uses: ruby/setup-ruby@v1
         with:
           ruby-version: 3.4.1
           bundler-cache: true
