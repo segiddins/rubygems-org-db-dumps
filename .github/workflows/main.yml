@@ -20,7 +20,7 @@ jobs:
       - name: "Setup Ruby"
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.4.1
+          ruby-version: "3.4"
           bundler-cache: true
       - uses: ikalnytskyi/action-setup-postgres@v7
       - run: |
