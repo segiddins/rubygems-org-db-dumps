@@ -22,7 +22,11 @@ jobs:
         with:
           ruby-version: "3.4"
           bundler-cache: true
-      - uses: ikalnytskyi/action-setup-postgres@v7
+      - name: Start PostgreSQL as the runner so COPY can write to the checkout
+        run: |
+          bin="$(pg_config --bindir)"
+          "$bin/initdb" -D "$RUNNER_TEMP/pgdata" -U postgres --auth-host=scram-sha-256 --auth-local=trust --pwfile=<(echo postgres)
+          "$bin/pg_ctl" -D "$RUNNER_TEMP/pgdata" -o "-k $RUNNER_TEMP" -l "$RUNNER_TEMP/postgres.log" start
       - run: |
           echo "localhost:5432:*:*:postgres" >> ~/.pgpass
       - run: |
