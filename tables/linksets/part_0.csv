@@ -4592,7 +4592,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 19351,17054,https://github.com/clivecrous/Remarkably,,,,,,2009-07-25 18:36:53,2021-06-30 13:28:51.859283
 19352,19810,,,,,,,2009-07-25 18:36:54,2009-07-25 18:36:54
 19353,19811,http://rednails.rubyforge.org/,,,,,,2009-07-25 18:36:54,2009-07-25 18:36:54
-19354,15181,http://redcloth.org,"",http://redcloth.org/textile/,http://rubyforge.org/mailman/listinfo/redcloth-upwards,http://github.com/jgarber/redcloth,http://jgarber.lighthouseapp.com/projects/13054-redcloth/tickets,2009-07-25 18:36:54,2010-03-01 19:28:19.528713
+19354,15181,https://github.com/jgarber/redcloth,"",http://redcloth.org/textile/,http://rubyforge.org/mailman/listinfo/redcloth-upwards,http://github.com/jgarber/redcloth,http://jgarber.lighthouseapp.com/projects/13054-redcloth/tickets,2009-07-25 18:36:54,2026-12-23 20:11:50.976574
 19355,19812,http://rbyaml.rubyforge.org,,,,,,2009-07-25 18:36:57,2009-07-25 18:36:57
 19356,19813,http://gpsd.berlios.de/,,,,,,2009-07-25 18:36:57,2009-07-25 18:36:57
 19357,19814,http://seattlerb.rubyforge.org/RailsRemoteControl,,,,,,2009-07-25 18:36:57,2009-07-25 18:36:57
@@ -10207,7 +10207,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 25294,26446,http://github.com/tisba/cliff,,,,,,2010-02-13 18:23:28.507651,2010-02-13 18:23:28.51132
 25295,26447,http://github.com/david/runner,,,,,,2010-02-13 18:41:26.388601,2010-02-13 18:41:26.390228
 25296,26448,http://github.com/habermann24/phoney,,,,,,2010-02-13 22:04:38.520698,2010-02-13 22:04:38.524837
-25297,26449,http://guerilla-di.org/sequencer,,,,,,2010-02-13 22:31:52.176198,2010-02-13 22:31:52.17781
+25297,26449,https://github.com/guerilla-di/sequencer,,,,,,2010-02-13 22:31:52.176198,2026-12-28 10:40:46.637372
 25298,26450,http://mysql-win.rubyforge.org,,,,,,2010-02-13 23:04:42.845686,2010-02-13 23:04:42.849574
 25299,26451,https://beatsdrummachine.com/,,,,,,2010-02-13 23:28:39.931315,2018-06-29 17:09:03.906636
 25300,26452,http://github.com/tyler/BkTree,,,,,,2010-02-13 23:35:43.498499,2010-02-13 23:35:43.500183
@@ -13599,7 +13599,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 28743,29988,http://github.com/kukoarmas/winprofile,,,,,,2010-06-16 07:43:11.321644,2010-06-16 07:43:11.32542
 28744,29989,http://github.com/joshbuddy/tumbler,,,,,,2010-06-16 08:03:04.092139,2010-06-16 08:03:04.09613
 28747,29992,http://github.com/ayanko/vim-bundle,,,,,,2010-06-16 08:13:10.580229,2010-06-16 08:13:10.584287
-28748,29993,https://github.com/tuberq/tuber-gem,,,,,,2010-06-16 08:23:25.268719,2026-08-13 07:49:19.588148
+28748,29993,https://github.com/tuberq/tuber-ruby,,,,,,2010-06-16 08:23:25.268719,2026-12-22 22:36:16.335411
 28749,29994,,,,,,,2010-06-16 08:46:16.732162,2010-06-16 08:46:16.732162
 28750,29995,http://github.com/waseem/joey,http://wiki.github.com/waseem/Joey/,"","",http://github.com/waseem/Joey,http://github.com/waseem/Joey/issues,2010-06-16 14:00:16.167269,2010-06-22 17:56:34.800556
 28751,29996,http://github.com/setfire/capistrano-provisioning,,,,,,2010-06-16 15:21:31.392453,2010-06-16 15:23:30.128577
@@ -46939,7 +46939,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 62641,65577,"",,,,,,2012-10-08 20:28:38.484162,2012-10-08 20:28:38.486591
 62642,65578,http://github.com/ciniglio/DistributedRails,,,,,,2012-10-08 21:01:27.564712,2012-10-08 21:04:24.777974
 62643,65579,https://github.com/trobrock/slydell,,,,,,2012-10-08 21:46:46.571919,2012-10-08 21:46:46.574941
-62644,65580,https://github.com/jcieslar/przelewy24_payment,,,,,,2012-10-08 22:01:54.941347,2012-10-08 22:01:54.944811
+62644,65580,https://infovation.pl,,,,,,2012-10-08 22:01:54.941347,2026-12-23 21:03:38.300161
 62645,65581,http://rubygems.org/gems/object-filters,"","","",https://github.com/c00lryguy/object-filters,"",2012-10-08 22:34:09.399534,2012-10-08 22:43:30.09355
 62646,65582,http://github.com/dark-panda/ncsa-parser,,,,,,2012-10-08 22:44:32.636822,2012-10-08 22:44:32.638139
 62647,65583,"",,,,,,2012-10-08 23:06:01.625157,2012-10-08 23:06:01.630837
@@ -56943,7 +56943,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 72792,75762,,,,,,,2013-04-12 10:38:12.271194,2013-04-12 10:38:12.271194
 72794,75764,https://github.com/pechdavid/woodchuck,,,,,,2013-04-12 10:43:38.997147,2013-04-12 10:43:38.999267
 72795,75765,http://github.com/redding/dassets,,,,,,2013-04-12 11:23:47.777056,2013-04-12 11:23:47.779094
-72796,75766,http://github.com/more-ron/simple-masker,,,,,,2013-04-12 11:55:06.930343,2013-04-12 11:55:06.932403
+72796,75766,https://github.com/more-ron/simple-masker,,,,,,2013-04-12 11:55:06.930343,2026-12-25 17:31:49.690233
 72797,75767,https://github.com/mwoods79/rippersnapper,,,,,,2013-04-12 12:04:01.795072,2013-04-12 12:04:01.797097
 72798,75768,"",,,,,,2013-04-12 12:08:56.728257,2013-04-12 12:08:56.730542
 72799,75769,http://github.com/benib/jekyll-exiftag,,,,,,2013-04-12 12:33:10.907633,2013-04-12 12:33:10.91017
@@ -62368,7 +62368,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 78300,81276,https://github.com/halorgium/r_fast_r_furious,,,,,,2013-07-17 23:00:28.674124,2013-07-18 00:49:37.568459
 78301,81277,http://rubygems.org/gems/bsf_scrape,,,,,,2013-07-17 23:01:20.468814,2013-07-17 23:01:20.470956
 78302,81278,https://github.com/teddyphreak/ruby-snmputils.git,,,,,,2013-07-17 23:25:01.550232,2013-07-17 23:25:01.55268
-78303,81279,"",,,,,,2013-07-17 23:44:09.07428,2013-07-17 23:44:09.076754
+78303,81279,https://codeberg.org/anantone/concordance,,,,,,2013-07-17 23:44:09.07428,2026-12-25 18:16:45.095556
 78304,81280,https://github.com/weilu/collection-json-browser,,,,,,2013-07-18 00:15:17.523576,2013-07-18 00:15:17.525947
 78305,81281,https://github.com/brianstorti/gem-readme,,,,,,2013-07-18 00:17:09.816669,2014-01-12 01:46:16.680869
 78306,81282,https://github.com/pracstrat/dropzonejs-rails4,"",https://github.com/pracstrat/dropzonejs-rails4/blob/master/README.md,"","","",2013-07-18 01:45:03.133263,2013-07-18 01:46:58.205263
@@ -81283,7 +81283,7 @@ id,rubygem_id,home,wiki,docs,mail,code,bugs,created_at,updated_at
 97392,100515,http://github.com/fuksito/jquery-cropper,,,,,,2014-06-20 09:58:58.342895,2014-06-20 09:58:58.34507
 97393,100516,https://github.com/victormours/rspec-preloader,,,,,,2014-06-20 09:59:56.336534,2014-06-20 09:59:56.338838
 97394,100517,https://github.com/lonre/rack-forward,,,,,,2014-06-20 10:10:08.654897,2014-06-20 10:10:08.657112
-97395,100518,"",,,,,,2014-06-20 10:52:19.630983,2014-06-20 10:52:19.63319
+97395,100518,https://github.com/spickermann/period,,,,,,2014-06-20 10:52:19.630983,2026-12-27 17:00:30.831852
 97396,100519,https://github.com/jamesmoriarty/scorched-earth,,,,,,2014-06-20 11:38:34.606404,2016-12-07 07:54:03.281438
 97397,100520,http://rubygems.org/gems/google-distance-ruby,,,,,,2014-06-20 11:47:48.638726,2014-06-20 11:47:48.641077
 97398,100521,http://githut.com/lushunshun,,,,,,2014-06-20 11:59:52.461502,2014-06-20 11:59:52.464062
